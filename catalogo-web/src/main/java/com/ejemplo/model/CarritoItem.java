@@ -1,4 +1,4 @@
-package main.java.com.ejemplo.model;
+package com.ejemplo.model;
 public class CarritoItem {
     private Producto producto;
     private int cantidad;

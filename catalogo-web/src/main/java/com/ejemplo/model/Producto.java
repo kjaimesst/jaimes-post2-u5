@@ -1,4 +1,5 @@
-package main.java.com.ejemplo.model;
+package com.ejemplo.model;
+
 public class Producto {
     private int id;
     private String nombre;
