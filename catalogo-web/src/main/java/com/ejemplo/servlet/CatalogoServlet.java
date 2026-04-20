@@ -50,4 +50,23 @@ public class CatalogoServlet extends HttpServlet {
         req.getRequestDispatcher("/WEB-INF/views/catalogo.jsp")
         .forward(req, resp);
     }
+    @Override
+    protected void doPost(HttpServletRequest req, HttpServletResponse resp)
+        throws ServletException, IOException {
+
+    String nombre = req.getParameter("nombre");
+    String categoria = req.getParameter("categoria");
+    int precio = Integer.parseInt(req.getParameter("precio"));
+
+    // Crear nuevo producto (id simple)
+    int nuevoId = catalogo.size() + 1;
+
+    Producto nuevo = new Producto(nuevoId, nombre, categoria, precio, 1);
+
+    catalogo.add(nuevo);
+
+    // Redirigir para que se vea en la lista
+    resp.sendRedirect("catalogo");
+    }
+
 }

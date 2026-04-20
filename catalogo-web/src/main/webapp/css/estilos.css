@@ -1,0 +1,67 @@
+/* Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Fondo general */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #f5e6dc, #f8d7da); /* beige + rosita */
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Contenedor */
+.container {
+    background: #fffaf7; /* beige clarito */
+    padding: 30px;
+    width: 350px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Título */
+h1 {
+    margin-bottom: 20px;
+    color: #a67c7c; /* rosado oscuro suave */
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #e0cfc2; /* beige */
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: #fff;
+}
+
+/* Botón */
+button {
+    width: 100%;
+    padding: 10px;
+    background: #e6a4a4; /* rosa pastel */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Hover */
+button:hover {
+    background: #d98c8c; /* rosa un poquito más fuerte */
+}
+
+/* Texto */
+p {
+    margin-top: 15px;
+    color: #555;
+}
